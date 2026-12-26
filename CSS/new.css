@@ -23,3 +23,13 @@ button{
   background-color: blue;
   color: white;
 }
+
+body.dark button{
+  color: white;
+  background-color: gray;
+}
+
+body.blue button{
+  color: white;
+  background-color: lightblue;
+}

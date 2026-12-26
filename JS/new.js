@@ -18,3 +18,4 @@ blueMode.addEventListener('click', function(){
   body.classList.remove('dark', 'light')
   body.classList.add('blue')
 })
+
