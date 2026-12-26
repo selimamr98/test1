@@ -8,3 +8,18 @@ h1{
 button{
   padding: 10px;
 }
+
+.dark{
+  background-color: black;
+  color: white;
+}
+
+.light{
+  background-color: white;
+  color: black;
+}
+
+.blue{
+  background-color: blue;
+  color: white;
+}
